@@ -23,7 +23,7 @@
 		"socket.io": "^4.8.4"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"spyfall-types": "workspace:*",
 		"typescript": "^7.0.2"
 	}
