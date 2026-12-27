@@ -8,3 +8,5 @@
 docs
 packages/*/docs
 packages/client/.claude
+**/.env.production
+**/.env*.local
