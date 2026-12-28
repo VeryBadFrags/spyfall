@@ -43,3 +43,15 @@ corepack enable
 pnpm install
 pnpm dev # runs the server & client in parallel
 ```
+
+## Self-host with Docker
+
+- Run the client and server together with [Docker Compose](https://docs.docker.com/compose/):
+
+```sh
+docker compose up -d
+```
+
+- Open <http://localhost:8080>.
+
+Set `SPYFALL_PORT` to use another port (e.g. `SPYFALL_PORT=3000 docker compose up -d`).
