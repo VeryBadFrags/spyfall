@@ -19,7 +19,7 @@ export default class ConnectionManager {
 
 	initSocket(setConnectedToServer: (connected: boolean) => void) {
 		if (!this.socket) {
-			this.socket = io(import.meta.env.VITE_API_URL);
+			this.socket = io(import.meta.env.VITE_API_URL || undefined);
 		}
 
 		this.socket.on("connect", () => {
